@@ -1,0 +1,232 @@
+{
+  "period": "April 2026",
+  "plans": [
+    {
+      "id": "plan-ae-standard",
+      "name": "Standard AE Plan",
+      "type": "% ARR",
+      "rate": 0.08,
+      "accelerator": null,
+      "description": "8% of ARR for closed-won deals"
+    },
+    {
+      "id": "plan-senior-ae",
+      "name": "Senior AE Plan",
+      "type": "% ARR + Accelerator",
+      "rate": 0.09,
+      "accelerator": {
+        "threshold": "quota",
+        "multiplier": 1.5
+      },
+      "description": "9% of ARR + 1.5x accelerator above quota"
+    },
+    {
+      "id": "plan-sdr-spif",
+      "name": "SDR SPIF Plan",
+      "type": "SPIF",
+      "rate": 150,
+      "accelerator": null,
+      "description": "$150 per qualified demo booked"
+    }
+  ],
+  "reps": [
+    {
+      "id": "rep-jordan",
+      "name": "Jordan Martinez",
+      "role": "AE",
+      "quota": 120000,
+      "quotaType": "ARR",
+      "planId": "plan-ae-standard",
+      "token": "jordan-rep-token-abc123",
+      "attainmentPct": 69
+    },
+    {
+      "id": "rep-taylor",
+      "name": "Taylor Chen",
+      "role": "Senior AE",
+      "quota": 150000,
+      "quotaType": "ARR",
+      "planId": "plan-senior-ae",
+      "token": "taylor-rep-token-def456",
+      "attainmentPct": 108
+    },
+    {
+      "id": "rep-sam",
+      "name": "Sam Rodriguez",
+      "role": "SDR",
+      "quota": 20,
+      "quotaType": "demos",
+      "planId": "plan-sdr-spif",
+      "token": "sam-rep-token-ghi789",
+      "attainmentPct": 70
+    },
+    {
+      "id": "rep-alex",
+      "name": "Alex Kim",
+      "role": "New AE",
+      "quota": 80000,
+      "quotaType": "ARR",
+      "planId": "plan-ae-standard",
+      "token": "alex-rep-token-jkl012",
+      "attainmentPct": 29
+    }
+  ],
+  "deals": [
+    {
+      "id": "deal-1",
+      "repId": "rep-jordan",
+      "dealName": "Acme Corp",
+      "closedDate": "2026-04-03",
+      "amount": 18500,
+      "rate": 0.08,
+      "commission": 1480,
+      "status": "PAID",
+      "daysOld": 24,
+      "acceleratorApplied": false,
+      "notes": null
+    },
+    {
+      "id": "deal-2",
+      "repId": "rep-jordan",
+      "dealName": "TechFlow Inc",
+      "closedDate": "2026-04-08",
+      "amount": 24000,
+      "rate": 0.08,
+      "commission": 1920,
+      "status": "PENDING",
+      "daysOld": 19,
+      "acceleratorApplied": false,
+      "notes": "Pending approval — flagged >15 days"
+    },
+    {
+      "id": "deal-3",
+      "repId": "rep-jordan",
+      "dealName": "Summit Partners",
+      "closedDate": "2026-04-05",
+      "amount": 31000,
+      "rate": 0.08,
+      "commission": 2480,
+      "status": "PENDING",
+      "daysOld": 22,
+      "acceleratorApplied": false,
+      "notes": "Pending approval — flagged >15 days"
+    },
+    {
+      "id": "deal-4",
+      "repId": "rep-jordan",
+      "dealName": "BlueSky Media",
+      "closedDate": "2026-04-18",
+      "amount": 9200,
+      "rate": 0.08,
+      "commission": 736,
+      "status": "PAID",
+      "daysOld": 9,
+      "acceleratorApplied": false,
+      "notes": null
+    },
+    {
+      "id": "deal-5",
+      "repId": "rep-taylor",
+      "dealName": "Maple Insurance",
+      "closedDate": "2026-04-04",
+      "amount": 42000,
+      "rate": 0.09,
+      "commission": 3780,
+      "status": "PAID",
+      "daysOld": 23,
+      "acceleratorApplied": false,
+      "notes": null
+    },
+    {
+      "id": "deal-6",
+      "repId": "rep-taylor",
+      "dealName": "ClearPath Health",
+      "closedDate": "2026-04-10",
+      "amount": 38500,
+      "rate": 0.09,
+      "commission": 3465,
+      "status": "PAID",
+      "daysOld": 17,
+      "acceleratorApplied": false,
+      "notes": null
+    },
+    {
+      "id": "deal-7",
+      "repId": "rep-taylor",
+      "dealName": "Nexus Financial",
+      "closedDate": "2026-04-15",
+      "amount": 55000,
+      "rate": 0.135,
+      "commission": 4950,
+      "status": "PAID",
+      "daysOld": 12,
+      "acceleratorApplied": true,
+      "notes": "1.5x accelerator applied — above quota"
+    },
+    {
+      "id": "deal-8",
+      "repId": "rep-taylor",
+      "dealName": "Ridgeline Ops",
+      "closedDate": "2026-04-20",
+      "amount": 27000,
+      "rate": 0.09,
+      "commission": 2430,
+      "status": "PENDING",
+      "daysOld": 7,
+      "acceleratorApplied": false,
+      "notes": null
+    },
+    {
+      "id": "deal-9",
+      "repId": "rep-sam",
+      "dealName": "April Demos Batch",
+      "closedDate": "2026-04-25",
+      "amount": 2100,
+      "rate": 150,
+      "commission": 2100,
+      "status": "PAID",
+      "daysOld": 2,
+      "acceleratorApplied": false,
+      "notes": "14 qualified demos × $150"
+    },
+    {
+      "id": "deal-10",
+      "repId": "rep-sam",
+      "dealName": "April Pending Demos",
+      "closedDate": "2026-04-25",
+      "amount": 900,
+      "rate": 150,
+      "commission": 900,
+      "status": "DISPUTED",
+      "daysOld": 2,
+      "acceleratorApplied": false,
+      "notes": "DISPUTED: Sam claims 16 total demos, manager logged 14. 6 demos × $150 = $900 in dispute."
+    },
+    {
+      "id": "deal-11",
+      "repId": "rep-alex",
+      "dealName": "Westfield Group",
+      "closedDate": "2026-04-16",
+      "amount": 15000,
+      "rate": 0.08,
+      "commission": 1200,
+      "status": "PENDING",
+      "daysOld": 11,
+      "acceleratorApplied": false,
+      "notes": null
+    },
+    {
+      "id": "deal-12",
+      "repId": "rep-alex",
+      "dealName": "Vantage Corp",
+      "closedDate": "2026-04-21",
+      "amount": 8500,
+      "rate": 0.08,
+      "commission": 680,
+      "status": "PENDING",
+      "daysOld": 6,
+      "acceleratorApplied": false,
+      "notes": null
+    }
+  ]
+}
